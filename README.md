@@ -34,6 +34,8 @@ You need Windows 10 or 11, 64-bit.
 ## The Kingdom of Altonis roadmap
 The **Altonis roadmap** button shows what is out, in progress and coming up in our level 75 mod for XI: Forever Offline. It gets the newest version each time. You can also [read it in your browser](https://35millinteractive.github.io/altonis-roadmap/).
 
+**Altonis Admin** is for our own team and needs a passkey.
+
 ## Good to know
 - DevSheet only reads. It cannot change your files.
 - It goes online only to get a link you open, or the roadmap. It sends no data about you or your files. If a link was the last thing you had open, it gets the newest version when DevSheet starts.
